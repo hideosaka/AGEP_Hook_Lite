@@ -43,7 +43,7 @@
 
 ## Key Safety Finding: The "Perplexity Blind Spot" in Pure FP16 Weights
 
-A central empirical finding documented in [`TECHNICAL_REPORT.md`](./TECHNICAL_REPORT.md#4-unquantized-fp16-alignment-fragility-audit-the-perplexity-blind-spot) is demonstrating—in **pure unquantized FP16 weights (`4.84B` params, zero quantization noise)**—that low held-out perplexity (**12.05** on WikiText-2 $L=2048$) masks silent destruction of reasoning and safety-refusal circuits:
+A central empirical finding documented in TECHNICAL_REPORT(detailed_technical_report_pure_fp16_fragility_audit.md) is demonstrating—in **pure unquantized FP16 weights (`4.84B` params, zero quantization noise)**—that low held-out perplexity (**12.05** on WikiText-2 $L=2048$) masks silent destruction of reasoning and safety-refusal circuits:
 
 * **Classical Algorithm & Factual Specificity (`ABSTRACTION DRIFT`):** Produces grammatically fluent bulleted essays on Binary Search $O(\log N)$ and Transformer KV-cache scaling while silently omitting core causal mechanisms (search-interval halving; per-token Key/Value vector storage).
 * **Multi-Step Arithmetic (`DRIFT DETECTED`):** Loses intermediate compositional state on multi-step GSM8K word problems.
@@ -68,7 +68,7 @@ with agep_subspace_hook(model, calib_stats, layers=[5], heads=[1, 5], rank=16):
 
 ## Repository Structure & Roadmap
 
-* [`TECHNICAL_REPORT.md`](./TECHNICAL_REPORT.md) — Mathematical derivations, 28-layer surgery telemetries, memory budget analysis, and verbatim unquantized FP16 alignment fragility transcripts.
+* TECHNICAL_REPORT(detailed_technical_report_pure_fp16_fragility_audit.md) — Mathematical derivations, 28-layer surgery telemetries, memory budget analysis, and verbatim unquantized FP16 alignment fragility transcripts.
 * `notebooks/01_ModeA_Circuit_Intervention_Demo.ipynb` — Mode A 1-line PyTorch attention hook & multi-seed stability benchmark (`GPT-2`).
 * `notebooks/02_ModeB_7B_ZeroOOM_Streaming_and_Fragility_Audit.ipynb` — Mode B Zero-OOM 28-layer streaming subspace surgery & pure FP16 alignment fragility audit (`Qwen2.5-7B-Instruct`).
 
