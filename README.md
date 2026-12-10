@@ -1,4 +1,3 @@
-[public_github_repository_readme.md](https://github.com/user-attachments/files/36134649/public_github_repository_readme.md)
 # AGEP-Hook Lite
 
 **Training-Free Affine-Whitened Subspace Intervention and Zero-OOM 1-Layer Streaming Surgery for Mechanistic Interpretability & Open-Weight LLMs**
@@ -26,8 +25,8 @@
 
 | Interactive Notebook | Target Model | Runtime & Hardware | What It Verifies |
 | :--- | :--- | :--- | :--- |
-| **[`01_ModeA_Circuit_Intervention_Demo.ipynb`]([URL_COLAB_MODE_A])** | `gpt2` (124M) | ~2 min (Colab T4 / L4, `0.85 GiB` VRAM) | $255\times$ PPL collapse arrest (`66,676.93` $\to$ `261.16`), 77.0% Layer-0 MSE drop, 5-seed Spearman $\rho = 0.9987$, 1-line head probing |
-| **[`02_ModeB_7B_ZeroOOM_Streaming_and_Fragility_Audit.ipynb`]([URL_COLAB_MODE_B])** | `Qwen/Qwen2.5-7B-Instruct` | Part 1: ~5s instant telemetry<br>Part 2: Full 28-layer live T4 run (`2.0–3.84 GiB` VRAM) | ~18,970–20,200$\times$ PPL stabilization (`228,591.41` $\to$ `11.27` / `12.05`), Zero-CPU-OOM FP64 Block-OBS, and Pure FP16 Alignment Fragility Audit |
+| 01_ModeA_Circuit_Intervention_Demo.ipynb | `gpt2` (124M) | ~2 min (Colab T4 / L4, `0.85 GiB` VRAM) | $255\times$ PPL collapse arrest (`66,676.93` $\to$ `261.16`), 77.0% Layer-0 MSE drop, 5-seed Spearman $\rho = 0.9987$, 1-line head probing |
+| 02_ModeB_7B_ZeroOOM_Streaming_and_Fragility_Audit.ipynb | `Qwen/Qwen2.5-7B-Instruct` | Part 1: ~5s instant telemetry<br>Part 2: Full 28-layer live T4 run (`2.0–3.84 GiB` VRAM) | ~18,970–20,200$\times$ PPL stabilization (`228,591.41` $\to$ `11.27` / `12.05`), Zero-CPU-OOM FP64 Block-OBS, and Pure FP16 Alignment Fragility Audit |
 
 ---
 
